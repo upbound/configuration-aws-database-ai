@@ -2,6 +2,9 @@ import models.io.upbound.awsm.rds.v1beta1 as rdsv1beta1
 import models.io.upbound.dev.meta.v1alpha1 as metav1alpha1
 import models.io.upbound.platform.aws.v1alpha1 as platformawsv1alpha1
 
+# The ownerReferences uid is the XR's uid. Crossplane render (used by up since
+# v0.49.0) derives it deterministically from the XR's GVK, namespace and name:
+# uuid5(nil, "aws.platform.upbound.io/v1alpha1, Kind=SQLInstance\0<namespace>\0<name>").
 _items = [
     metav1alpha1.CompositionTest{
         metadata.name: "test-mysql"
@@ -47,7 +50,7 @@ _items = [
                                 controller = True
                                 kind = "SQLInstance"
                                 name = "rds-metrics-database-ai-mysql"
-                                uid = ""
+                                uid = "2be3caef-fc53-54a6-a915-e13792056881"
                             }
                         ]
                     }
@@ -94,7 +97,7 @@ _items = [
                                 controller = True
                                 kind = "SQLInstance"
                                 name = "rds-metrics-database-ai-mysql"
-                                uid = ""
+                                uid = "2be3caef-fc53-54a6-a915-e13792056881"
                             }
                         ]
                     }
@@ -161,7 +164,7 @@ _items = [
                                 controller = True
                                 kind = "SQLInstance"
                                 name = "rds-metrics-database-ai-postgres"
-                                uid = ""
+                                uid = "0cbb746a-65f3-58d2-9305-ff33d385b1e1"
                             }
                         ]
                     }
@@ -207,7 +210,7 @@ _items = [
                                 controller = True
                                 kind = "SQLInstance"
                                 name = "rds-metrics-database-ai-postgres"
-                                uid = ""
+                                uid = "0cbb746a-65f3-58d2-9305-ff33d385b1e1"
                             }
                         ]
                     }
