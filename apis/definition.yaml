@@ -114,5 +114,5 @@ spec:
                       format: date-time
                       description: When the decision was made
                   required:
-                  - reasoning
-                  - timestamp
+                    - reasoning
+                    - timestamp
