@@ -40,16 +40,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "rds-metrics-database-ai-mysql"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "rds-metrics-database-ai-mysql"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {
@@ -87,16 +77,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "rds-metrics-database-ai-mysql"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "rds-metrics-database-ai-mysql"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {
@@ -131,7 +111,7 @@ _items = [
                     spec = {
                         parameters = {
                             engine = "postgres"
-                            engineVersion = "13.18"
+                            engineVersion = "17"
                             networkRef = {
                                 id = "rds-metrics-database-ai-scale"
                             }
@@ -154,16 +134,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "rds-metrics-database-ai-postgres"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "rds-metrics-database-ai-postgres"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {
@@ -173,7 +143,7 @@ _items = [
                                 matchControllerRef = True
                             }
                             engine = "postgres"
-                            engineVersion = "13.18"
+                            engineVersion = "17"
                             instanceClass = "db.t3.micro"
                             passwordSecretRef = {
                                 key = "password"
@@ -200,16 +170,6 @@ _items = [
                         labels = {
                             "crossplane.io/composite" = "rds-metrics-database-ai-postgres"
                         }
-                        ownerReferences = [
-                            {
-                                apiVersion = "aws.platform.upbound.io/v1alpha1"
-                                blockOwnerDeletion = True
-                                controller = True
-                                kind = "SQLInstance"
-                                name = "rds-metrics-database-ai-postgres"
-                                uid = ""
-                            }
-                        ]
                     }
                     spec = {
                         forProvider = {

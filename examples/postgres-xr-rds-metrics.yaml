@@ -13,7 +13,7 @@ spec:
   parameters:
     region: us-west-2
     engine: postgres
-    engineVersion: "13.18"
+    engineVersion: "17"
     storageGB: 5
     instanceClass: db.t3.micro
     passwordSecretRef:
