@@ -32,11 +32,11 @@ spec:
       period: 300
       target: "status.performanceMetrics"
     credentials:
-      - name: aws-creds
-        source: Secret
-        secretRef:
-          namespace: crossplane-system
-          name: aws-creds
+    - name: aws-creds
+      source: Secret
+      secretRef:
+        namespace: crossplane-system
+        name: aws-creds
   - step: crossplane-contrib-function-auto-ready
     functionRef:
       name: crossplane-contrib-function-auto-ready
