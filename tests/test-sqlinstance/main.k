@@ -111,7 +111,7 @@ _items = [
                     spec = {
                         parameters = {
                             engine = "postgres"
-                            engineVersion = "17"
+                            engineVersion = "18"
                             networkRef = {
                                 id = "rds-metrics-database-ai-scale"
                             }
@@ -143,7 +143,7 @@ _items = [
                                 matchControllerRef = True
                             }
                             engine = "postgres"
-                            engineVersion = "17"
+                            engineVersion = "18"
                             instanceClass = "db.t3.micro"
                             passwordSecretRef = {
                                 key = "password"
