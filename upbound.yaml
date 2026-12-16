@@ -15,7 +15,7 @@ spec:
   - apiVersion: pkg.crossplane.io/v1
     kind: Configuration
     package: xpkg.upbound.io/upbound/configuration-aws-network
-    version: v2.0.0
+    version: v2.2.0
   - apiVersion: pkg.crossplane.io/v1
     kind: Function
     package: xpkg.upbound.io/crossplane-contrib/function-auto-ready
@@ -23,11 +23,11 @@ spec:
   - apiVersion: pkg.crossplane.io/v1
     kind: Function
     package: xpkg.upbound.io/upbound/function-claude
-    version: v0.4.0
+    version: v0.4.13
   - apiVersion: pkg.crossplane.io/v1beta1
     kind: Function
     package: xpkg.upbound.io/upbound/function-rds-metrics
-    version: v0.0.7
+    version: v0.8.0
   description: AI-powered Crossplane configuration for AWS RDS with intelligent scaling.
     Automatically analyzes CloudWatch metrics and makes data-driven scaling decisions
     using Claude AI. Includes Crossplane Operations for scheduled scaling with full
