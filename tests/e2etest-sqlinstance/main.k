@@ -8,7 +8,7 @@ _items = [
         metadata.name: "sqlinstances"
         spec= {
             crossplane.autoUpgrade.channel: "None"
-            crossplane.version: "2.1.1-up.1"
+            crossplane.version: "2.5.0-up.1"
             defaultConditions: ["Ready"]
             manifests: [
                 # MariaDB instance with AI-powered scaling enabled
